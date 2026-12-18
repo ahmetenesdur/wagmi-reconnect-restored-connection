@@ -1,0 +1,14 @@
+{
+  "name": "wagmi-reconnect-restored-connection",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Minimal reproduction: the user connects a wallet during reconnect, which then finds no wallets. The connection restored from storage stays in state.",
+  "type": "module",
+  "scripts": {
+    "start": "node repro.mjs"
+  },
+  "dependencies": {
+    "@wagmi/core": "3.6.10",
+    "viem": "2.58.14"
+  }
+}
